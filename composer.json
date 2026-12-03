@@ -1,7 +1,7 @@
 {
     "name": "ezsystems/ezdfs-fsbackend-dispatcher",
-    "description": "eZ Publish Dispatcher DFS backend",
-    "type": "ezpublish-legacy-extension",
+    "description": "eZ Publish Dispatcher DFS backend Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
         {
@@ -23,6 +23,7 @@
         "mockery/mockery": "dev-master"
     },
     "extra": {
+        "exponential": { "status": "community" },
         "ezpublish-legacy-extension-name": "ezdfs-fsbackend-dispatcher"
     },
     "suggest": {
